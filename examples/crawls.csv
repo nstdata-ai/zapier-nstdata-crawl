@@ -1,0 +1,2 @@
+start_url,max_pages,max_depth,crawl_id,status,completed,failed,returned,next_cursor,titles,urls
+https://docs.nstdata.io/docs/crawl/workflow,2,1,,,,,,,,
