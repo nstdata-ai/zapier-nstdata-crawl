@@ -1,4 +1,4 @@
-[中文首页](../../README.zh-CN.md) · [English](../en/workflows.md)
+[中文首页](../../README.zh-CN.md) · [English](../en/workflows.md) · [安装教程](../../INSTALL.zh-CN.md) · [下载和试跑工作流](../../workflows/README.zh-CN.md)
 
 # 三个工作流，从输入到验收
 

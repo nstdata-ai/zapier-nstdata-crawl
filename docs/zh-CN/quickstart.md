@@ -1,4 +1,4 @@
-[中文首页](../../README.zh-CN.md) · [English](../en/quickstart.md)
+[中文首页](../../README.zh-CN.md) · [English](../en/quickstart.md) · [安装教程](../../INSTALL.zh-CN.md) · [下载和试跑工作流](../../workflows/README.zh-CN.md)
 
 # 第一个 Zap，把网址变成标题和摘要
 

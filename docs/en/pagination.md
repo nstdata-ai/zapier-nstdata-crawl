@@ -1,4 +1,4 @@
-[Home](../../README.md) · [简体中文](../zh-CN/pagination.md)
+[Home](../../README.md) · [简体中文](../zh-CN/pagination.md) · [Installation](../../INSTALL.md) · [Runnable examples](../../workflows/README.md)
 
 # Resume a website crawl without duplicating pages
 

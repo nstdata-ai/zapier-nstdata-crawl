@@ -1,12 +1,30 @@
-# Nstdata Crawl for Zapier 中文指南
+# <img src="docs/assets/nstdata.png" width="42" height="42" alt=""> Nstdata Crawl for Zapier
 
-[English](README.md) · [第一次搭建工作流](docs/zh-CN/quickstart.md) · [三个可照着搭的例子](docs/zh-CN/workflows.md)
+**[安装与连接](INSTALL.zh-CN.md)** · [插件源码](plugin/) · [工作流与代码示例](workflows/README.zh-CN.md) · [下载 ZIP](https://github.com/nstdata-ai/zapier-nstdata-crawl/archive/refs/heads/main.zip) · [English](README.md)
 
-把网址填进 Google 表格，Zapier 就能把页面标题和摘要写回原行。也可以把网页保存为 PDF，或者从一个入口跟随链接采集多页。
+用 Zapier 把网页标题和摘要写回 Google 表格，将当前网页保存成 PDF，或者从一个入口批量采集文档。**1.0.0 提供 8 个动作**，工作流从表格、浏览器扩展等其他应用触发。
 
-> **使用范围 · 1.0.0**
->
-> 本仓库公开提供教程和示例数据。Zapier 上的 **nstdata crawl** 目前需要邀请才能使用，请用已接受邀请的账号登录。
+> **先看这里**　源码可公开下载。Zapier 上的 **nstdata crawl** 仍需邀请，接受邀请后在动作列表里添加即可。下载 ZIP 可以本地试跑，也可以用来开发自己的私有副本。
+
+## 从哪里开始
+
+| 我的目标 | 直接打开 |
+| --- | --- |
+| 第一次使用 Zapier | [接受邀请、获取 API Key、添加连接和测试](INSTALL.zh-CN.md) |
+| 照着搭一个工作流 | [表格回填、PDF 归档、网站采集](docs/zh-CN/workflows.md) |
+| 下载可运行的示例 | [4 个离线工作流示例和 3 个可复制的代码步骤](workflows/README.zh-CN.md) |
+| 了解插件实现 | [8 个动作及字段](plugin/index.js) · [请求和鉴权](plugin/api.js) · [采集和文件处理](plugin/actions.js) · [输入验证](plugin/inputs.js) · [测试](plugin/test/) |
+
+### 没有邀请也能本地试跑
+
+安装 Node.js 22 或更高版本，下载并解压仓库，在包含 `plugin` 和 `workflows` 的目录中运行。
+
+```sh
+npm ci --prefix plugin
+node workflows/run.js page
+```
+
+看到 `Example Domain` 就说明本地读页流程跑通。示例使用模拟响应，不需要密钥，不消耗采集额度。
 
 ## 试试第一条工作流
 

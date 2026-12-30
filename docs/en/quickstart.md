@@ -1,4 +1,4 @@
-[Home](../../README.md) · [简体中文](../zh-CN/quickstart.md)
+[Home](../../README.md) · [简体中文](../zh-CN/quickstart.md) · [Installation](../../INSTALL.md) · [Runnable examples](../../workflows/README.md)
 
 # Turn a URL into a title and an excerpt with your first Zap
 

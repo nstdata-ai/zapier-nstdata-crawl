@@ -1,0 +1,16 @@
+.DS_Store
+.env*
+.zapier*
+!.zapierignore
+*.log
+*.pem
+*.key
+*.zip
+*.har
+.npmrc
+node_modules/
+coverage/
+build/
+output/
+private/
+evidence/

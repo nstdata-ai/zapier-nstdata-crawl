@@ -1,4 +1,4 @@
-[Home](../../README.md) · [简体中文](../zh-CN/batch.md)
+[Home](../../README.md) · [简体中文](../zh-CN/batch.md) · [Installation](../../INSTALL.md) · [Runnable examples](../../workflows/README.md)
 
 # Keep duplicate URLs tied to the right rows
 

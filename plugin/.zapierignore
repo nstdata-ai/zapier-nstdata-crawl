@@ -1,0 +1,7 @@
+test/
+scripts/
+*.log
+.env*
+.zapierapprc
+.zapierrc
+.DS_Store

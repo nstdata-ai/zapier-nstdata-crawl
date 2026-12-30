@@ -1,4 +1,4 @@
-[Home](../../README.md) · [简体中文](../zh-CN/workflows.md)
+[Home](../../README.md) · [简体中文](../zh-CN/workflows.md) · [Installation](../../INSTALL.md) · [Runnable examples](../../workflows/README.md)
 
 # Three Zaps to build by hand
 

@@ -1,0 +1,18 @@
+{
+  "name": "zapier-nstdata-crawl",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Nstdata web data integration for Zapier",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "validate": "zapier-platform validate --without-style",
+    "package": "zapier-platform build"
+  },
+  "dependencies": {
+    "zapier-platform-core": "19.4.0"
+  },
+  "devDependencies": {
+    "zapier-platform-cli": "19.4.0"
+  }
+}

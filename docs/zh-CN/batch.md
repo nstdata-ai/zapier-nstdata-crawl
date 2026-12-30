@@ -1,4 +1,4 @@
-[中文首页](../../README.zh-CN.md) · [English](../en/batch.md)
+[中文首页](../../README.zh-CN.md) · [English](../en/batch.md) · [安装教程](../../INSTALL.zh-CN.md) · [下载和试跑工作流](../../workflows/README.zh-CN.md)
 
 # 批量采集后，怎样把重复网址写回各自的行
 

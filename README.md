@@ -1,12 +1,30 @@
-# Nstdata Crawl for Zapier
+# <img src="docs/assets/nstdata.png" width="42" height="42" alt=""> Nstdata Crawl for Zapier
 
-[简体中文](README.zh-CN.md) · [Build your first Zap](docs/en/quickstart.md) · [Choose a workflow](docs/en/workflows.md)
+**[Installation](INSTALL.md)** · [Plugin source](plugin/) · [Workflows](workflows/) · [Download ZIP](https://github.com/nstdata-ai/zapier-nstdata-crawl/archive/refs/heads/main.zip) · **[中文说明](README.zh-CN.md)** · [中文安装教程](INSTALL.zh-CN.md)
 
-Add a URL to Google Sheets and have a Zap write the page title and excerpt back to the same row. You can also save a page as a PDF in Google Drive or collect Markdown from a website.
+Use Zapier to fill in page titles and excerpts in Google Sheets, archive a browser tab as a PDF or collect Markdown from linked pages. **Version 1.0.0 provides eight actions** that work with triggers from other apps.
 
-> **Access · Version 1.0.0**
->
-> This repository contains public guides and sample data. Access to the **nstdata crawl** app on Zapier requires an invitation. Sign in with the account that accepted it.
+> **Access** · The source is public. The hosted **nstdata crawl** app on Zapier is invite-only. After accepting an invitation, add it as an action in the editor. Download the ZIP to try local examples or build a private development copy.
+
+## Start here
+
+| Goal | Open |
+| --- | --- |
+| Connect the app for the first time | [Accept the invitation, get a key, connect and test](INSTALL.md) |
+| Build a Zap in the editor | [Sheets, PDF and website workflows](docs/en/workflows.md) |
+| Try downloadable examples | [Four offline workflows and three copyable code steps](workflows/README.md) |
+| Explore the plugin | [Action definitions](plugin/index.js) · [API and authentication](plugin/api.js) · [Content and file handling](plugin/actions.js) · [Input validation](plugin/inputs.js) · [Tests](plugin/test/) |
+
+### Run locally without an invitation
+
+Install Node.js 22 or later, extract the ZIP and open a terminal in the directory containing `plugin` and `workflows`.
+
+```sh
+npm ci --prefix plugin
+node workflows/run.js page
+```
+
+Look for `Example Domain` in the result. The demo uses simulated responses and requires no API key or credits.
 
 ## Try your first Zap
 
@@ -17,8 +35,6 @@ Add a URL to Google Sheets and have a Zap write the page title and excerpt back 
 [Follow the setup guide](docs/en/quickstart.md) for account setup, defaults and troubleshooting.
 
 ## Choose an action
-
-Start your Zap with a trigger from another app, then select one of these eight actions.
 
 | Goal | Action | Required input | Result to use next |
 | --- | --- | --- | --- |
@@ -39,7 +55,7 @@ Start your Zap with a trigger from another app, then select one of these eight a
 | Submit duplicate URLs and keep each row paired with its own result | [Batch processing and retries](docs/en/batch.md) |
 | Save more than one batch without skipping pages | [Pagination and recovery](docs/en/pagination.md) |
 
-These are instructions for building Zaps manually. Use the sample CSV files for [one page](examples/pages.csv), [duplicate URLs](examples/batch.csv) or [a website crawl](examples/crawls.csv). The files supply test data only.
+Use these guides to build Zaps manually in the editor. Use the sample CSV files for [one page](examples/pages.csv), [duplicate URLs](examples/batch.csv) or [a website crawl](examples/crawls.csv). The files supply test data only.
 
 ## Before you run
 

@@ -1,4 +1,4 @@
-[中文首页](../../README.zh-CN.md) · [English](../en/pagination.md)
+[中文首页](../../README.zh-CN.md) · [English](../en/pagination.md) · [安装教程](../../INSTALL.zh-CN.md) · [下载和试跑工作流](../../workflows/README.zh-CN.md)
 
 # 网站采集写到一半，怎样从原位置恢复
 
