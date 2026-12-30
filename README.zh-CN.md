@@ -1,6 +1,16 @@
-# <img src="docs/assets/nstdata.png" width="42" height="42" alt=""> Nstdata Crawl for Zapier
+<p align="center">
+  <img src="docs/assets/nstdata.png" width="80" height="80" alt="">
+</p>
 
-**[安装与连接](INSTALL.zh-CN.md)** · [插件源码](plugin/) · [工作流与代码示例](workflows/README.zh-CN.md) · [下载 ZIP](https://github.com/nstdata-ai/zapier-nstdata-crawl/archive/refs/heads/main.zip) · [English](README.md)
+<h1 align="center">Nstdata Crawl for Zapier</h1>
+
+<p align="center">
+  <a href="INSTALL.zh-CN.md">安装与连接</a> ·
+  <a href="plugin/">插件源码</a> ·
+  <a href="workflows/README.zh-CN.md">工作流与代码示例</a> ·
+  <a href="https://github.com/nstdata-ai/zapier-nstdata-crawl/archive/refs/heads/main.zip">下载 ZIP</a> ·
+  <a href="README.md">English</a>
+</p>
 
 用 Zapier 把网页标题和摘要写回 Google 表格，将当前网页保存成 PDF，或者从一个入口批量采集文档。**1.0.0 提供 8 个动作**，工作流从表格、浏览器扩展等其他应用触发。
 

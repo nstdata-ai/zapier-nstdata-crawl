@@ -1,6 +1,17 @@
-# <img src="docs/assets/nstdata.png" width="42" height="42" alt=""> Nstdata Crawl for Zapier
+<p align="center">
+  <img src="docs/assets/nstdata.png" width="80" height="80" alt="">
+</p>
 
-**[Installation](INSTALL.md)** · [Plugin source](plugin/) · [Workflows](workflows/) · [Download ZIP](https://github.com/nstdata-ai/zapier-nstdata-crawl/archive/refs/heads/main.zip) · **[中文说明](README.zh-CN.md)** · [中文安装教程](INSTALL.zh-CN.md)
+<h1 align="center">Nstdata Crawl for Zapier</h1>
+
+<p align="center">
+  <a href="INSTALL.md">Installation</a> ·
+  <a href="plugin/">Plugin source</a> ·
+  <a href="workflows/">Workflows</a> ·
+  <a href="https://github.com/nstdata-ai/zapier-nstdata-crawl/archive/refs/heads/main.zip">Download ZIP</a> ·
+  <a href="README.zh-CN.md">中文说明</a> ·
+  <a href="INSTALL.zh-CN.md">中文安装教程</a>
+</p>
 
 Use Zapier to fill in page titles and excerpts in Google Sheets, archive a browser tab as a PDF or collect Markdown from linked pages. **Version 1.0.0 provides eight actions** that work with triggers from other apps.
 
